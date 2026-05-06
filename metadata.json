@@ -1,0 +1,6 @@
+{
+  "name": "FitTrack AI Pro",
+  "description": "An interactive health intelligence system for personalized tracking, AI coaching, calorie analysis, and holistic wellness.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}

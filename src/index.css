@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-primary: #10b981; /* Emerald 500 */
+  --color-brand-secondary: #3b82f6; /* Blue 500 */
+  --color-brand-dark: #0f172a; /* Slate 900 */
+  --color-brand-vibrant: #ec4899; /* Pink 500 */
+  --color-brand-warm: #f59e0b; /* Amber 500 */
+  
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+  --radius-3xl: 2rem;
+}
+
+@layer utilities {
+  .bg-mesh {
+    background-color: #f8fafc;
+    background-image: 
+      radial-gradient(at 0% 0%, hsla(161, 71%, 48%, 0.1) 0px, transparent 50%),
+      radial-gradient(at 50% 0%, hsla(217, 91%, 60%, 0.08) 0px, transparent 50%),
+      radial-gradient(at 100% 0%, hsla(330, 81%, 60%, 0.05) 0px, transparent 50%);
+  }
+  .glass {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  .glass-dark {
+    background: rgba(15, 23, 42, 0.8);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+  }
+  .bg-vibrant-gradient {
+    background: linear-gradient(135deg, #10b981 0%, #3b82f6 100%);
+  }
+  .bg-warm-gradient {
+    background: linear-gradient(135deg, #f59e0b 0%, #ef4444 100%);
+  }
+  .bg-dark-gradient {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  }
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-slate-50 text-slate-900 antialiased;
+  }
+}
+
+.markdown-body h1 { @apply text-2xl font-bold mb-4; }
+.markdown-body h2 { @apply text-xl font-bold mb-3; }
+.markdown-body h3 { @apply text-lg font-bold mb-2; }
+.markdown-body p { @apply mb-4 leading-relaxed; }
+.markdown-body ul { @apply list-disc pl-5 mb-4; }
+.markdown-body li { @apply mb-1; }
